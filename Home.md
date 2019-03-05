@@ -5,4 +5,5 @@ Shortlink: [http://go.dhs.sg/ptm4dhs](go.dhs.sg/ptm4dhs)
 Full URL: [https://ptm4dhs.pythonanywhere.com](https://ptm4dhs.pythonanywhere.com)
 
 In the event the site is not available, you can try the UI here at CodePen:
-* _TO BE ADDED_
+* [Landing Page](https://codepen.io/YJLIM/full/aXGryb)
+* [Student Dashboard](https://codepen.io/YJLIM/full/jdKgvB)
